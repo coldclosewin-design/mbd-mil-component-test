@@ -1,0 +1,38 @@
+{
+  "_comment": "두 config의 스키마 예시. 실제로는 별도 파일 2개로 저장된다. 빈 문자열/빈 배열 = 미설정(필요 시점에 사용자 질문).",
+
+  "project_config": {
+    "_path": "TestArtifacts/_config/project_config.json",
+    "schemaVersion": 1,
+    "modelRoots": [
+      "C:/Work/LampProj/ASW/Components",
+      "C:/Work/LampProj/ASW/Top"
+    ],
+    "matSources": {
+      "dirs": [
+        "C:/Work/LampProj/Interface",
+        "C:/Work/LampProj/Calibration"
+      ],
+      "extraFiles": []
+    },
+    "enumClassDirs": [],
+    "polarion": {
+      "projectName": ""
+    }
+  },
+
+  "component_config": {
+    "_path": "TestArtifacts/<컴포넌트명>/00_setup/component_config.json",
+    "componentName": "LowbeamController",
+    "componentPath": "C:/Work/LampProj/ASW/Components/LowbeamController.slx",
+    "topModels": ["ILCU"],
+    "resolvedMatFiles": [
+      "C:/Work/LampProj/Interface/BusDefs_Common.mat",
+      "C:/Work/LampProj/Interface/IF_Lowbeam.mat",
+      "C:/Work/LampProj/Calibration/Cal_Lowbeam.mat"
+    ],
+    "polarionKeyword": "Lowbeam",
+    "fixedStep": 0.005,
+    "fundamentalRate": 0.005
+  }
+}

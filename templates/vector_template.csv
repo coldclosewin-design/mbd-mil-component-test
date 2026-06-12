@@ -1,0 +1,11 @@
+time,In_SwitchSts,In_VehSpd,In_DiagBus.VoltOk,EXP_Out_LampCmd,EXP_Out_PwmDuty
+#TYPE,boolean,double,boolean,boolean,double
+#ABSTOL,,,,,0.5
+#RELTOL,,,,,0
+#PARAM,K_FadeTime,0.2
+0.000,0,0,1,0,0
+0.005,1,30,1,0,0
+0.100,1,30,1,1,85.0
+0.500,1,30,1,1,85.0
+0.505,0,30,1,1,85.0
+0.705,0,30,1,0,0
